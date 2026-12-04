@@ -17,7 +17,7 @@ app.add_middleware(
         "https://trading-strategy-backtester-epjcqerep-neetali18.vercel.app",
         "https://trading-strategy-backtester-6403ny79g-neetali18.vercel.app",
     ],
-    allow_credentials=FalseS,
+    allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
 )
