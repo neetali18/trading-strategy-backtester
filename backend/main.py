@@ -39,6 +39,8 @@ def get_stock_data(symbol: str, period: str = "1mo"):
             )
 
         history = yf.Ticker(symbol).history(period=period)
+        print("Symbol:", symbol, "| Period:", period)
+        print("Rows received:", len(history))
 
         if history.empty:
             raise HTTPException(
